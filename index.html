@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Creative City — Город как пространство возможностей</title>
+<meta name="description" content="Creative City — оператор наружной рекламы в Алматы. Бренд-платформа.">
+<meta name="theme-color" content="#02050D">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,200..900;1,200..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{if(localStorage.getItem('cc-motion')==='off')document.documentElement.classList.add('no-motion')}catch(e){}</script>
+</head>
+<body>
+<canvas class="scene" id="scene" aria-hidden="true"></canvas>
+<div class="cursor" aria-hidden="true"><i class="cursor__dot"></i><i class="cursor__ring"></i></div>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <img src="assets/img/logo-cc-white.png" alt="" width="900" height="450">
+  <span class="loader__n mono" id="loaderN">000</span>
+  <i class="loader__line"><i id="loaderBar"></i></i>
+</div>
+
+<header class="top">
+  <a class="top__logo" href="#hero" aria-label="Creative City — в начало"><img class="is-white" src="assets/img/logo-cc-white.png" alt="" width="900" height="450"><img class="is-color" src="assets/img/logo-cc-color.png" alt="" width="900" height="450"></a>
+  <div class="top__dock glass">
+    <span class="top__where mono" aria-hidden="true"><b id="whereN">01</b><i>/09</i><span id="whereT">Суть</span></span>
+    <button class="top__motion" id="motionToggle" type="button" aria-pressed="false">Отключить анимацию</button>
+    <a class="top__cta" href="#lab">Creative Lab</a>
+  </div>
+  <i class="top__bar" id="bar" aria-hidden="true"></i>
+</header>
+
+<main>
+  <!-- 01 обложка -->
+  <section class="s hero" id="hero" data-label="Суть">
+    <div class="hero__pin">
+      <div class="kicker"><span class="mono">(01)</span><span class="mono">brand platform · creative city · алматы</span></div>
+      <h1 class="hero__title" aria-label="Город как пространство возможностей">
+        <span class="hero__line"><span>Город как</span></span>
+        <span class="hero__line"><span>пространство</span></span>
+        <span class="hero__line hero__line--thin"><span>возможностей</span></span>
+      </h1>
+      <div class="hero__aside">
+        <p class="hero__claim">Оператор наружной рекламы, объединяющий масштаб, технологии, креативность и сервис.</p>
+        <div class="hero__scroll mono"><i></i>прокрутите</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 миссия -->
+  <section class="s mission" id="mission" data-label="Миссия">
+    <div class="mission__pin">
+      <div class="kicker"><span class="mono">(02)</span><span class="mono">миссия и обещание</span></div>
+      <p class="mission__text" id="missionText">Помогать бизнесу становиться <b>заметной частью города.</b> Большая реклама <b>без больших сложностей.</b></p>
+    </div>
+  </section>
+
+  <!-- 03 ядро ценностей -->
+  <section class="s core" id="core" data-label="Ядро">
+    <div class="core__pin">
+      <div class="core__head">
+        <div class="kicker"><span class="mono">(03)</span><span class="mono">ядро ценностей</span></div>
+        <h2 class="h2">Десять<span class="thin">опор бренда</span></h2>
+      </div>
+      <div class="core__stage"><div class="core__ring" id="ring"></div></div>
+    </div>
+  </section>
+
+  <!-- 04 якоря -->
+  <section class="s anchors" id="anchors" data-label="Якоря">
+    <div class="anchors__pin">
+      <div class="anchors__track" id="anchorsTrack">
+        <div class="anchors__intro">
+          <div class="kicker kicker--light"><span class="mono">(04)</span><span class="mono">визуальные якоря</span></div>
+          <h2 class="h2 anchors__h">Шесть<br>образов</h2>
+          <p class="anchors__lead">По ним узнают Creative City — в роликах, на экранах и в соцсетях.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 город -->
+  <section class="s frame" id="frame" data-label="Город">
+    <div class="frame__pin">
+      <div class="frame__window" id="frameWin">
+        <img decoding="async" src="assets/img/led-night-029.jpg" alt="LED-экран Creative City ночью, Аль-Фараби / Жамакаева" data-cap="LED · Аль-Фараби / Жамакаева · ночь">
+        <img loading="lazy" decoding="async" src="assets/img/led-night-025.jpg" alt="LED-экран Creative City, Назарбаева / Нурлы Тау, ночь" data-cap="LED · Назарбаева / Нурлы Тау">
+        <img loading="lazy" decoding="async" src="assets/img/cityboard-287.jpg" alt="Ситиборд Creative City, Сейфуллина, ТЦ Форум" data-cap="Ситиборд · Сейфуллина / ТЦ Форум">
+        <img loading="lazy" decoding="async" src="assets/img/trassa-01.jpg" alt="Билборд Creative City на трассе" data-cap="Билборд · трасса">
+      </div>
+      <div class="frame__words" aria-label="Город — ваша аудитория"><span class="frame__w">Город —</span><span class="frame__w frame__w--thin">ваша аудитория</span></div>
+      <div class="frame__cap glass mono" id="frameCap">реальные конструкции creative city</div>
+    </div>
+  </section>
+
+  <!-- 06 характер -->
+  <section class="s char" id="char" data-label="Характер" data-theme="light">
+    <div class="wrap">
+      <div class="char__head">
+        <div class="kicker kicker--dark"><span class="mono">(06)</span><span class="mono">характер · 12 шкал</span></div>
+        <h2 class="h2 h2--dark">Дерзкий визуально,<span class="thin thin--blue">спокойный вербально</span></h2>
+      </div>
+      <div class="char__scales" id="scales"></div>
+    </div>
+  </section>
+
+  <!-- 07 голос -->
+  <section class="s voice" id="voice" data-label="Голос">
+    <div class="wrap voice__head"><div class="kicker"><span class="mono">(07)</span><span class="mono">речевые якоря</span></div><p class="voice__note">Слоган не закрепляется — бренд говорит библиотекой коротких фраз. Дерзко визуально, спокойно вербально.</p></div>
+    <div class="voice__rows" id="voiceRows"></div>
+  </section>
+
+  <!-- 08 анти-ДНК -->
+  <section class="s anti" id="anti" data-label="Анти-ДНК" data-theme="light">
+    <div class="wrap">
+      <div class="anti__head">
+        <div>
+          <div class="kicker kicker--dark"><span class="mono">(08)</span><span class="mono">анти-ДНК</span></div>
+          <h2 class="h2 h2--dark">Чего<span class="thin thin--blue">в бренде нет</span></h2>
+        </div>
+        <p class="anti__lead">Одиннадцать запретов, по которым проверяется каждый ролик, макет и пост.</p>
+      </div>
+      <ul class="anti__grid" id="antiList"></ul>
+    </div>
+  </section>
+  <!-- 09 Creative Lab -->
+  <section class="s lab" id="lab" data-label="Creative Lab">
+    <div class="wrap">
+      <div class="lab__head">
+        <div>
+          <div class="kicker"><span class="mono">(09)</span><span class="mono">creative lab</span></div>
+          <h2 class="h2">Соберите<span class="thin">идею</span></h2>
+        </div>
+        <p class="lab__lead">Пять пулов карты бренда. Нажмите на барабан или крутите все сразу — бриф ниже готов для команды или внешнего ИИ.</p>
+      </div>
+      <div class="reels" id="reels"></div>
+      <div class="lab__ctl">
+        <button class="btn btn--neon" id="spinAll" type="button">Крутить все</button>
+        <button class="btn glass" id="copyBrief" type="button">Скопировать бриф</button>
+        <span class="lab__msg mono" id="labMsg" role="status"></span>
+      </div>
+      <div class="lab__doc glass"><div class="lab__dochead mono"><span>бриф · готов к отправке</span><span id="briefCount"></span></div><p class="lab__brief" id="brief"></p></div>
+    </div>
+  </section>
+
+  <!-- финал -->
+  <section class="s final" id="final" data-label="Финал">
+    <h2 class="sr">От идеи до города.</h2>
+    <div class="final__track"><div class="final__pin">
+      <p class="final__words" aria-hidden="true"><span class="fw fw--1">От идеи</span><span class="fw fw--2">до города.</span></p>
+      <div class="final__float" id="slabFloat"><div class="final__slab glass" id="slab">
+        <div class="final__row mono"><span>creative city</span><span>алматы · 2026</span></div>
+        <img src="assets/img/logo-cc-white.png" alt="Creative City" width="900" height="450">
+        <p class="final__promise">Большая реклама<br>без больших сложностей.</p>
+        <div class="final__row mono"><span>наружная реклама</span><span>led · ситиборды</span></div>
+      </div></div>
+    </div></div>
+    <footer class="final__foot wrap">
+      <nav class="final__nav mono" aria-label="Сцены">
+        <a href="#hero">01 суть</a><a href="#mission">02 миссия</a><a href="#core">03 ядро</a><a href="#anchors">04 якоря</a><a href="#frame">05 город</a><a href="#char">06 характер</a><a href="#voice">07 голос</a><a href="#anti">08 анти-днк</a><a href="#lab">09 lab</a>
+      </nav>
+      <p class="final__note">Город как пространство возможностей.<br><span class="mono">brand platform 1.0 · декабрь 2026</span></p>
+      <a class="final__up" href="#hero">Наверх <span aria-hidden="true">↑</span></a>
+    </footer>
+  </section></main>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js" defer></script>
+<script src="js/data.js" defer></script>
+<script src="js/app.js" defer></script>
+<script src="js/scene.js" defer></script>
+</body>
+</html>
